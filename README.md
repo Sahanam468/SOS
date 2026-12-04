@@ -1,4 +1,4 @@
-# 🚨 HelpLink – Real-Time Rural Emergency Assistance Platform
+# 🚨 HelpLink(SOS) – Real-Time Rural Emergency Assistance Platform
 
 <p align="center">
   <strong>Connecting people in need with volunteers who can help.</strong>
