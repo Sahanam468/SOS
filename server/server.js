@@ -15,7 +15,7 @@ app.use(express.json());
 app.get('/api/health', (req, res) => res.json({ ok: true }));
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/help', require('./routes/help'));
-app.use('/api/feedback', require('./routes/feedback'));
+app.use('/api/feedback', require('./routes/Feedback'));
 
 const server = http.createServer(app);
 const io = new Server(server, { cors: { origin } });

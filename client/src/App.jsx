@@ -5,7 +5,7 @@ import Auth from './pages/Auth';
 import UserDashboard from './pages/UserDashboard';
 import VolunteerDashboard from './pages/VolunteerDashboard';
 import Settings from './pages/Settings';
-import Feedback from './pages/Feedback';
+import Feedback from './pages/feedback';
 
 function Home() {
   const { user } = useAuth();
