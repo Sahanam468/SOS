@@ -430,9 +430,7 @@ The following improvements are planned for future development:
 <img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/7448fc47-4d2d-4049-9fda-8ed3594673e3" />
 <img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/f4e11baa-a4c6-43b1-89e3-2524d0144873" />
 <img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/b26bc31b-fe79-402e-aa48-662a7629b5b8" />
-<img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/49cc071b-dbb5-4cc0-8997-ef1b8dedded8" />
 <img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/ee86e0ad-9e80-48d8-9f01-15899c72b078" />
-<img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/216eb5a4-3afb-4857-a8cc-d6f615a0ba36" />
 <img width="1710" height="1112" alt="image" src="https://github.com/user-attachments/assets/778512b4-51f6-4190-90ed-06afb4dcf5a4" />
 
 
