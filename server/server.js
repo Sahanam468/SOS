@@ -23,7 +23,7 @@ app.get('/api/health', (req, res) => res.json({ ok: true }));
 // NOTE: the name after ./routes/ must match the real file name EXACTLY (Linux is case-sensitive)
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/help', require('./routes/help'));
-app.use('/api/feedback', require('./routes/Feedback'));
+app.use('/api/feedback', require('./routes/feedback'));
 
 const server = http.createServer(app);
 const io = new Server(server, { cors: { origin } });
